@@ -1,3 +1,21 @@
+# Horizon
+
+Monorepo of small daily cron apps (GitHub Actions). Each app fetches live data and
+commits its output to git. See README.md for layout, IDEAS.md for the backlog.
+
+## Rules (follow strictly)
+
+1. **Simplest thing that works.** Write only the code the current app needs. No
+   speculative features, config, abstractions, or shared libraries until two apps
+   actually need the same code.
+2. **No known issues left behind.** Verify by running the app for real. If a
+   limitation is accepted, document it in the app's README.
+3. **Organized structure.** Simple does not mean messy. Every app lives in
+   `apps/<app-name>/` (`index.ts`, `README.md`, `data/`) with its own workflow at
+   `.github/workflows/<app-name>.yml` and root `package.json` scripts.
+4. **One app at a time.** Build in the order in IDEAS.md; update its status there.
+
+## Bun
 
 Default to using Bun instead of Node.js.
 

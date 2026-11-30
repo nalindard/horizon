@@ -1,12 +1,18 @@
 {
   "name": "horizon",
-  "module": "index.ts",
   "type": "module",
   "private": true,
+  "scripts": {
+    "flipbook": "bun apps/earth-flipbook/index.ts",
+    "flipbook:play": "bun apps/earth-flipbook/play.ts"
+  },
   "devDependencies": {
     "@types/bun": "latest"
   },
   "peerDependencies": {
     "typescript": "^5"
+  },
+  "dependencies": {
+    "jpeg-js": "^0.4.4"
   }
 }

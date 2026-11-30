@@ -9,7 +9,7 @@ Apps are built **one at a time**, in the priority order below.
 
 | Priority | App            | Lane                                          | Status  |
 | -------- | -------------- | --------------------------------------------- | ------- |
-| 1        | Earth Flipbook | Live NASA data                                | Planned |
+| 1        | Earth Flipbook | Live NASA data                                | Built   |
 | 2        | Living Forest  | Self-evolving nature sim, driven by real data | Planned |
 | 3        | Coral Reef     | Self-evolving nature sim, driven by real data | Planned |
 
@@ -25,9 +25,9 @@ high-resolution text art. Each day becomes one frame of a flipbook.
   (also available via `api.nasa.gov` with an API key).
 - **Transform:** Image → braille / Unicode-block art (2×4 dots per character, much
   finer than a plain ASCII ramp), with color preserved.
-- **Output per day:** text frame in multiple formats (e.g. `.ansi`, `.html`, `.txt`)
-  plus metadata (timestamp, satellite position, sun angle).
-- **Accumulation:** frames compile into a terminal-playable / browser-playable animation.
+- **Output per day:** text frame as `.ansi` (colored, terminal) and `.txt` (plain, GitHub)
+  with a header line (UTC time, center coordinates).
+- **Accumulation:** frames play back as a terminal animation (`bun run flipbook:play`).
 - **After 1 year:** Earth rotating through all four seasons — cloud systems,
   snow cover advancing and retreating, the terminator line shifting with the solstices.
 
